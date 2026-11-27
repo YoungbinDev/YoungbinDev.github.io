@@ -1,23 +1,9 @@
-<!DOCTYPE html>
-<!--
-  ============================================================
-  ASHES PROTOCOL — PRIVACY POLICY TEMPLATE
-  ============================================================
-  채우거나 확인해야 할 곳 (Ctrl+F로 찾으세요):
-    1. [CONTACT_EMAIL]  → 문의 받을 이메일 주소로 전부 교체
-    2. [EFFECTIVE_DATE] → 최초 공개일 (예: 2026-08-15)
-    3. 아래 "수집하는 정보" 섹션 — 실제 게임이 수집하는 것만 남기고
-       해당 없는 항목은 지우세요. 온라인/코옵 기능이 아직 없으면
-       관련 문단을 삭제하면 됩니다.
-  ※ 저는 변호사가 아니며, 이건 표준 템플릿입니다. 실제 수집 데이터에
-     맞게 조정하고, 필요하면 법률 검토를 받으세요.
-  ============================================================
--->
-<html lang="ko">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — Ashes Protocol</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AshesProtocol on Steam | Privacy Policy · 개인정보처리방침</title>
   <style>
     :root {
       --bg: #0d0f12;
@@ -89,109 +75,70 @@
       color: var(--muted);
       font-size: 13px;
     }
+  
+    nav { margin-bottom: 24px; }
+    nav a + a { margin-inline-start: 18px; }
+    a { text-decoration: underline; text-underline-offset: 0.16em; }
+    a:focus-visible { outline: 2px solid var(--heading); outline-offset: 4px; }
+    section[lang="ko"] { border-top: 1px solid var(--border); margin-top: 48px; padding-top: 32px; }
+    h2.section-title { font-size: 26px; margin-top: 0; }
+    h3 { font-size: 19px; margin: 32px 0 10px; color: var(--heading); }
+    p, li { overflow-wrap: anywhere; }
+    @media (max-width: 540px) { .wrap { padding: 32px 18px 48px; } }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <p class="kicker">Ashes Protocol</p>
-      <h1>Privacy Policy</h1>
-      <p class="meta">Last updated: 2026-07-31</p>
-    </header>
-
-    <p>
-      This Privacy Policy explains how information is handled in connection with
-      <strong>Ashes Protocol</strong> (the "Game"), developed and published by
-      Im Youngbeen ("we", "us"). By playing the Game, you agree to the practices
-      described below.
-    </p>
-
-    <h2>1. Information We Collect</h2>
-    <p>We aim to collect only what is needed to run the Game and improve your experience:</p>
-    <ul>
-      <li>
-        <strong>Account &amp; platform data.</strong> When you launch the Game through
-        Steam, we receive a Steam identifier used to recognize your account and enable
-        Steam features. Steam (Valve) processes your purchase and account information
-        under its own policy.
-      </li>
-      <li>
-        <strong>Save &amp; progress data.</strong> Your in-game progress, settings, and
-        related save data are stored using PlayFab (a Microsoft/Azure service) so your
-        progress can be saved and synced.
-      </li>
-      <li>
-        <strong>Online / co-op session data.</strong> If you play online or cooperative
-        modes, technical data such as your IP address and session information may be
-        processed to establish and maintain multiplayer connections.
-      </li>
-      <li>
-        <strong>Diagnostic &amp; usage data.</strong> We may collect anonymous crash
-        reports and basic gameplay analytics to find bugs and improve the Game.
-      </li>
-    </ul>
-
-    <h2>2. How We Use Your Information</h2>
-    <ul>
-      <li>To operate the Game and save your progress across sessions.</li>
-      <li>To enable online and cooperative multiplayer features.</li>
-      <li>To diagnose crashes, fix bugs, and improve gameplay and balance.</li>
-      <li>To respond to support requests you send us.</li>
-    </ul>
-    <p>We do not sell your personal information.</p>
-
-    <h2>3. Third-Party Services</h2>
-    <p>
-      The Game relies on third-party platforms that process data under their own
-      privacy policies. Please review them:
-    </p>
-    <ul>
-      <li>Valve / Steam — <a href="https://store.steampowered.com/privacy_agreement/" target="_blank" rel="noopener">Steam Privacy Policy</a></li>
-      <li>Microsoft PlayFab — <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Microsoft Privacy Statement</a></li>
-    </ul>
-
-    <h2>4. Data Retention</h2>
-    <p>
-      We keep save and account data for as long as your account remains active or as
-      needed to provide the Game. You may request deletion of your data as described
-      below, subject to legal or technical limitations.
-    </p>
-
-    <h2>5. Your Rights</h2>
-    <p>
-      Depending on your location, you may have the right to access, correct, or delete
-      the personal data associated with you, or to object to certain processing. To make
-      a request, contact us at the address below.
-    </p>
-
-    <h2>6. Children's Privacy</h2>
-    <p>
-      The Game is not directed to children under the age required by the laws of their
-      country, and we do not knowingly collect personal information from them. If you
-      believe a child has provided us with personal data, please contact us so we can
-      remove it.
-    </p>
-
-    <h2>7. Changes to This Policy</h2>
-    <p>
-      We may update this Privacy Policy from time to time. Material changes will be
-      reflected by updating the "Last updated" date at the top of this page.
-    </p>
-
-    <h2>8. Contact</h2>
-    <p>
-      If you have any questions about this Privacy Policy or your data, contact us at:
-      <br>
-      <a href="mailto:youngbin.dev@gmail.com">youngbin.dev@gmail.com</a>
-    </p>
-
-    <footer>
-      &copy; <span id="year"></span> Im Youngbeen — Ashes Protocol. All rights reserved.
-    </footer>
-  </div>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+<main class="wrap">
+  <header>
+    <p class="kicker">AshesProtocol · Steam</p>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Updated <time datetime="2026-11-27">27 November 2026</time></p>
+  </header>
+  <nav aria-label="Language"><a href="#english" lang="en">English</a><a href="#korean" lang="ko">한국어</a></nav>
+  <section id="english" lang="en" aria-labelledby="en-title">
+    <h2 id="en-title" class="section-title">How the Steam edition handles your data</h2>
+    <p>BG Games, operated by Im Youngbeen in the Republic of Korea, is responsible for the game data described below. If you have a question or want to exercise a privacy right, email Im Youngbeen at <a href="mailto:youngbin.dev@gmail.com">youngbin.dev@gmail.com</a>.</p>
+    <h3>Signing in and saving your game</h3>
+    <p>When you start the game through Steam, it sends a Steam authentication ticket to Microsoft PlayFab to verify your Steam identity and find or create your game profile. The profile uses a Steam identifier, PlayFab player identifiers and a display name initially obtained from Steam. The game can also read a country code supplied by Steam or PlayFab for online session features.</p>
+    <p>PlayFab stores account-linked progress such as your character profile, inventory, in-game currency and completed missions. We use these records to restore your progress between sessions, apply rewards and resolve problems with saved data. Device preferences, including audio and voice controls, are saved locally on your PC.</p>
+    <h3>Playing and speaking with others</h3>
+    <p>Online play uses account, lobby and session identifiers, network connection data such as IP addresses, and gameplay state to connect players and keep the session in sync. Your in-game name and character actions are visible to other players in the session. A player's PC can host a co-op session. PlayFab provides lobby and networking services.</p>
+    <p>If voice chat is enabled, microphone audio is transmitted to other participants in the session. Playback volume can depend on the distance between characters. BG Games does not record voice conversations. You can turn voice chat off in Options or select Push to Talk to control when your microphone transmits.</p>
+    <h3>Diagnostics and support</h3>
+    <p>The game writes a connection log on your PC to help diagnose sign-in and multiplayer problems. It can include times, connection stages and error codes. The local connection log rotates as it reaches its size limit. The Steam build is configured without the Unreal Crash Report Client. If you email us a report, we receive your email address, message and any screenshots or logs you choose to attach. A log may contain a player identifier. Please leave out passwords, sign-in tickets and payment card details.</p>
+    <h3>Service providers and international processing</h3>
+    <p>Valve operates Steam, manages Steam accounts and processes purchases under its <a href="https://store.steampowered.com/privacy_agreement/">Steam Privacy Policy</a>. BG Games uses Microsoft PlayFab for authentication, account-linked storage and multiplayer. Data is sent over the network when you sign in, save progress or use online features. Email sent to our support address is delivered through Google Gmail.</p>
+    <p><a href="https://developer.microsoft.com/en-us/games/products/playfab/terms/">Microsoft’s PlayFab terms</a> allow game data to be processed in the United States and other countries where Microsoft, its affiliates or subcontractors operate. You can contact BG Games about transfers or request that processing stop. Online sign-in, cloud saves and multiplayer require the relevant account and connection data. We do not sell your personal information.</p>
+    <h3>Retention, deletion and your choices</h3>
+    <p>We keep the game profile and progress while we provide that profile to you. We keep support correspondence while handling the request and any related dispute. When the purpose ends or a verified deletion request is due, we delete the relevant records from the systems we control and request deletion from our processors where applicable. If the law requires a record to be kept, we retain it for the required period and then delete it. We restrict administrative access to the people who need it to operate the game or handle your request.</p>
+    <p>You can ask to access, correct, export or delete your data, or to stop or object to processing where applicable. Email us with the game title, your Steam ID and what you want us to do. We may ask for proof that you control the account. A parent, guardian or authorised representative may contact us on a player's behalf. If local law requires parental consent and you believe a child has provided data without it, please contact us.</p>
+    <p>Deleting your game profile can permanently remove inventory and progress. Uninstalling the game leaves your online profile in place. For Steam account or purchase records, use <a href="https://help.steampowered.com/">Steam Support</a>. You may also raise a concern with the data protection authority where you live.</p>
+    <h3>Updates</h3>
+    <p>We will publish revisions on this page with the update date and give notice of material changes through the game's Steam announcements before they take effect.</p>
+  </section>
+  <section id="korean" lang="ko" aria-labelledby="ko-title">
+    <h2 id="ko-title" class="section-title">Steam판 개인정보처리방침</h2>
+    <p>최종 수정일 <time datetime="2026-11-27">2026년 11월 27일</time></p>
+    <p>대한민국의 BG Games(대표 임영빈)는 아래에서 설명하는 게임 개인정보를 처리합니다. 개인정보 보호 담당자는 임영빈이며, 문의 및 권리 행사 창구는 <a href="mailto:youngbin.dev@gmail.com">youngbin.dev@gmail.com</a>입니다.</p>
+    <h3>로그인과 게임 저장</h3>
+    <p>Steam에서 게임을 실행하면 Steam 인증 티켓을 Microsoft PlayFab에 전송하여 본인 계정을 확인하고 게임 프로필을 생성하거나 불러옵니다. 이 과정에서 Steam 식별자, PlayFab 플레이어 식별자, Steam에서 처음 가져온 표시 이름을 처리합니다. 온라인 세션 기능에는 Steam 또는 PlayFab이 제공하는 국가 코드도 이용할 수 있습니다.</p>
+    <p>캐릭터 프로필, 인벤토리, 게임 내 재화, 완료한 임무 등 계정에 연결된 진행 정보는 PlayFab에 저장합니다. 이 정보는 다음 접속 때 진행도를 복원하고 보상을 지급하며 저장 오류를 처리하는 데 사용합니다. 음향과 음성 채팅 옵션 등 기기별 설정은 이용자의 PC에 저장합니다.</p>
+    <h3>협동 플레이와 음성</h3>
+    <p>온라인 플레이에서는 계정·로비·세션 식별자, IP 주소 등 연결 정보, 게임 진행 상태를 처리하여 참가자를 연결하고 게임 상태를 동기화합니다. 같은 세션의 참가자는 게임 내 표시 이름과 캐릭터의 행동을 볼 수 있습니다. 협동 세션은 참가자의 PC가 호스트할 수 있으며, 로비와 네트워크 연결에는 PlayFab을 이용합니다.</p>
+    <p>음성 채팅을 켜면 마이크 음성이 같은 세션의 다른 참가자에게 전달됩니다. 캐릭터 사이 거리에 따라 재생 음량이 달라질 수 있습니다. BG Games는 음성 대화를 녹음하지 않습니다. 옵션에서 음성 채팅을 끄거나 ‘눌러서 말하기’로 송신 시점을 조절할 수 있습니다.</p>
+    <h3>진단과 고객 문의</h3>
+    <p>게임은 로그인·멀티플레이 문제를 진단하기 위해 이용자의 PC에 연결 로그를 기록합니다. 로그에는 시각, 연결 단계와 오류 코드 등이 포함될 수 있으며 정해진 크기에 도달하면 파일이 순환 교체됩니다. Steam 빌드는 Unreal Crash Report Client를 포함하지 않도록 설정되어 있습니다. 이메일로 문의하면 운영자는 회신 주소, 문의 내용 및 이용자가 직접 첨부한 화면이나 로그를 받습니다. 로그에는 플레이어 식별자가 포함될 수 있습니다. 비밀번호, 인증 티켓, 결제 카드 정보는 보내지 마세요.</p>
+    <h3>서비스 제공업체와 국외 처리</h3>
+    <p>Valve는 <a href="https://store.steampowered.com/privacy_agreement/">Steam 개인정보처리방침</a>에 따라 Steam 계정과 스토어 결제를 처리합니다. BG Games는 게임 인증, 계정 데이터 저장과 멀티플레이 처리를 Microsoft PlayFab에 맡깁니다. 로그인하거나 진행도를 저장하고 온라인 기능을 사용할 때 필요한 데이터가 네트워크를 통해 전송됩니다. 문의 이메일 수신에는 Google Gmail을 이용합니다.</p>
+    <p><a href="https://developer.microsoft.com/en-us/games/products/playfab/terms/">Microsoft의 PlayFab 이용 조건</a>에 따라 게임 데이터는 미국 및 Microsoft, 계열사 또는 하도급업체가 운영하는 다른 국가에서 처리될 수 있습니다. 국외 이전 문의나 처리정지 요청은 위 이메일로 할 수 있습니다. 온라인 로그인, 클라우드 저장 및 멀티플레이에는 해당 계정·연결 정보 처리가 필요합니다. BG Games는 이용자의 개인정보를 판매하지 않습니다.</p>
+    <h3>보관·파기와 이용자의 권리</h3>
+    <p>게임 프로필과 진행도는 해당 프로필을 제공하는 동안 보관합니다. 문의 기록은 문의와 그에 관련된 분쟁을 처리하는 동안 보관합니다. 처리 목적이 끝나거나 본인 확인을 거친 삭제 요청에 따라 파기할 때에는 운영자가 관리하는 시스템에서 해당 기록을 삭제하고 필요한 경우 수탁자에게 삭제를 요청합니다. 법령에 따라 보존할 기록은 해당 기간 동안 보관한 뒤 삭제합니다. 운영자 권한은 게임 운영과 문의 처리에 필요한 사람에게만 부여합니다.</p>
+    <p>이용자는 개인정보의 열람·정정·삭제·내보내기를 요청하고, 적용되는 법에 따라 처리정지 또는 이의를 요청할 수 있습니다. 위 이메일로 게임명, Steam ID와 요청 내용을 보내주세요. 계정 보호를 위해 계정 소유 여부를 확인할 수 있습니다. 법정대리인이나 위임받은 대리인도 요청할 수 있습니다. 법정대리인 동의가 필요한 아동의 정보가 동의 없이 처리되었다고 판단되면 같은 창구에 알려주세요.</p>
+    <p>게임 프로필을 삭제하면 인벤토리와 진행도를 복구할 수 없을 수 있습니다. 게임을 PC에서 제거해도 온라인 프로필은 유지됩니다. Steam 계정과 구매 내역은 <a href="https://help.steampowered.com/">Steam 고객지원</a>으로 문의할 수 있습니다. 거주 지역의 개인정보 감독기관에도 고충을 제기할 수 있습니다.</p>
+    <h3>방침 변경</h3>
+    <p>변경된 방침과 수정일은 이 페이지에 공개하며, 중요한 사항은 적용 전에 게임의 Steam 공지를 통해 안내합니다.</p>
+  </section>
+  <footer>BG Games · AshesProtocol</footer>
+</main>
 </body>
 </html>
